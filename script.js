@@ -1,9 +1,9 @@
 const PreviewImage = document.querySelector("#visualizacao img");
 const TitleProduct = document.querySelector("h1");
 const NameColor = document.querySelector("#nome-cor-selecionada");
-const MiniImageColor0 = document.querySelector('[for="0-imagem"]');
-const MiniImageColor1 = document.querySelector('[for="1-imagem"]');
-const MiniImageColor2 = document.querySelector('[for="2-imagem"]');
+const MiniImageColor0 = document.getElementById("0-imagem-miniatura");
+const MiniImageColor1 = document.getElementById("1-imagem-miniatura");
+const MiniImageColor2 = document.getElementById("2-imagem-miniatura");
 
 const OptionsSize = ["41mm", "45mm"];
 const OptionsColor = [
@@ -83,9 +83,11 @@ function UpdateColorSelected() {
     ".jpeg";
 
   MiniImageColor0.src =
-    "./imagens/opcoes-cores/imagens-" + Color.toLowerCase() + "/imagem-0.jpeg";
+    "./imagens/opcoes-cores/imagens-"+ Color.toLowerCase() +"/imagem-0.jpeg";
   MiniImageColor1.src =
     "./imagens/opcoes-cores/imagens-" + Color.toLowerCase() + "/imagem-1.jpeg";
   MiniImageColor2.src =
     "./imagens/opcoes-cores/imagens-" + Color.toLowerCase() + "/imagem-2.jpeg";
+
+    console.log(BoxColorSelected)
 }
